@@ -3,7 +3,7 @@
 // ═══════════════════════════════════════════════════════════════
 
 // IMPORTANT: the URL of your published Windows release on GitHub.
-const DOWNLOAD_URL = "https://github.com/danikgumbar-spec/Weblock/releases/download/v1.0.0/Weblock.rar";
+const DOWNLOAD_URL = "https://github.com/danikgumbar-spec/Weblock/releases/download/v1.0.0/Weblock.zip";
 
 // The name shown everywhere on the page (nav, footer, texts, tab title).
 const BRAND = "Weblock";
